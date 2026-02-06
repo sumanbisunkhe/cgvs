@@ -1,0 +1,101 @@
+Id,FirstName,MiddleName,LastName,Email,Role,ProfilePictureUrl,IsEmailVerified,IsActive,CreatedAt,UpdatedAt,Country,MinGPA,AvgTuition,Website
+,Central College of Arts 1,,University,uni1@example.edu,UNIVERSITY,,true,true,,,Germany,2.88,17703.33,https://www.uni1.edu
+,Himalayan College of Arts 2,,University,uni2@example.edu,UNIVERSITY,,true,true,,,USA,2.68,19023.99,https://www.uni2.edu
+,Everest University 3,,University,uni3@example.edu,UNIVERSITY,,true,true,,,Canada,3.45,11501.15,https://www.uni3.edu
+,Eastern University 4,,University,uni4@example.edu,UNIVERSITY,,true,true,,,USA,2.78,19379.4,https://www.uni4.edu
+,Western Medical College 5,,University,uni5@example.edu,UNIVERSITY,,true,true,,,India,3.44,5891.17,https://www.uni5.edu
+,National College of Arts 6,,University,uni6@example.edu,UNIVERSITY,,true,true,,,Germany,2.61,17318.14,https://www.uni6.edu
+,Eastern College of Arts 7,,University,uni7@example.edu,UNIVERSITY,,true,true,,,India,2.04,11941.22,https://www.uni7.edu
+,National Medical College 8,,University,uni8@example.edu,UNIVERSITY,,true,true,,,Australia,3.43,10898.88,https://www.uni8.edu
+,Royal College of Arts 9,,University,uni9@example.edu,UNIVERSITY,,true,true,,,New Zealand,2.23,18787.85,https://www.uni9.edu
+,Metropolitan College of Arts 10,,University,uni10@example.edu,UNIVERSITY,,true,true,,,New Zealand,3.25,14269.06,https://www.uni10.edu
+,Central College of Arts 11,,University,uni11@example.edu,UNIVERSITY,,true,true,,,Germany,2.07,12180.06,https://www.uni11.edu
+,Pacific University 12,,University,uni12@example.edu,UNIVERSITY,,true,true,,,New Zealand,2.78,14520.76,https://www.uni12.edu
+,Global Business School 13,,University,uni13@example.edu,UNIVERSITY,,true,true,,,Canada,2.7,7927.13,https://www.uni13.edu
+,Global Institute of Tech 14,,University,uni14@example.edu,UNIVERSITY,,true,true,,,USA,2.19,7913.42,https://www.uni14.edu
+,Western Business School 15,,University,uni15@example.edu,UNIVERSITY,,true,true,,,New Zealand,2.3,7180.94,https://www.uni15.edu
+,Central Institute of Tech 16,,University,uni16@example.edu,UNIVERSITY,,true,true,,,USA,2.4,11153.04,https://www.uni16.edu
+,Everest College of Arts 17,,University,uni17@example.edu,UNIVERSITY,,true,true,,,India,3.34,12179.24,https://www.uni17.edu
+,Western College of Arts 18,,University,uni18@example.edu,UNIVERSITY,,true,true,,,UK,3.17,19910.61,https://www.uni18.edu
+,Everest University 19,,University,uni19@example.edu,UNIVERSITY,,true,true,,,India,2.21,12618.23,https://www.uni19.edu
+,National University 20,,University,uni20@example.edu,UNIVERSITY,,true,true,,,Australia,2.93,12188.09,https://www.uni20.edu
+,Himalayan Institute of Tech 21,,University,uni21@example.edu,UNIVERSITY,,true,true,,,New Zealand,2.67,11048.96,https://www.uni21.edu
+,Himalayan Business School 22,,University,uni22@example.edu,UNIVERSITY,,true,true,,,Australia,3.11,19671.59,https://www.uni22.edu
+,Royal College of Arts 23,,University,uni23@example.edu,UNIVERSITY,,true,true,,,UK,2.39,13238.93,https://www.uni23.edu
+,Eastern Institute of Tech 24,,University,uni24@example.edu,UNIVERSITY,,true,true,,,UK,2.85,16416.34,https://www.uni24.edu
+,Metropolitan University 25,,University,uni25@example.edu,UNIVERSITY,,true,true,,,UK,2.4,10283.14,https://www.uni25.edu
+,Eastern Business School 26,,University,uni26@example.edu,UNIVERSITY,,true,true,,,Australia,3.34,10453.45,https://www.uni26.edu
+,National Medical College 27,,University,uni27@example.edu,UNIVERSITY,,true,true,,,Germany,3.29,12810.45,https://www.uni27.edu
+,Metropolitan Business School 28,,University,uni28@example.edu,UNIVERSITY,,true,true,,,UK,2.14,10179.1,https://www.uni28.edu
+,Western College of Arts 29,,University,uni29@example.edu,UNIVERSITY,,true,true,,,UK,2.35,18068.1,https://www.uni29.edu
+,Metropolitan Business School 30,,University,uni30@example.edu,UNIVERSITY,,true,true,,,India,2.64,7754.76,https://www.uni30.edu
+,Metropolitan Institute of Tech 31,,University,uni31@example.edu,UNIVERSITY,,true,true,,,India,3.01,9156.12,https://www.uni31.edu
+,Everest Business School 32,,University,uni32@example.edu,UNIVERSITY,,true,true,,,UK,2.91,8729.87,https://www.uni32.edu
+,Eastern College of Arts 33,,University,uni33@example.edu,UNIVERSITY,,true,true,,,USA,2.09,11784.82,https://www.uni33.edu
+,Western College of Arts 34,,University,uni34@example.edu,UNIVERSITY,,true,true,,,UK,2.45,7994.74,https://www.uni34.edu
+,Royal College of Arts 35,,University,uni35@example.edu,UNIVERSITY,,true,true,,,India,2.96,5711.6,https://www.uni35.edu
+,Eastern College of Arts 36,,University,uni36@example.edu,UNIVERSITY,,true,true,,,UK,2.0,12549.59,https://www.uni36.edu
+,National Medical College 37,,University,uni37@example.edu,UNIVERSITY,,true,true,,,Germany,3.01,18159.77,https://www.uni37.edu
+,Pacific Business School 38,,University,uni38@example.edu,UNIVERSITY,,true,true,,,India,2.55,6493.11,https://www.uni38.edu
+,Western Institute of Tech 39,,University,uni39@example.edu,UNIVERSITY,,true,true,,,Germany,2.52,13488.36,https://www.uni39.edu
+,National Institute of Tech 40,,University,uni40@example.edu,UNIVERSITY,,true,true,,,Australia,3.05,13517.93,https://www.uni40.edu
+,Eastern College of Arts 41,,University,uni41@example.edu,UNIVERSITY,,true,true,,,Germany,3.24,16374.51,https://www.uni41.edu
+,Royal Institute of Tech 42,,University,uni42@example.edu,UNIVERSITY,,true,true,,,New Zealand,3.34,5946.06,https://www.uni42.edu
+,Himalayan Business School 43,,University,uni43@example.edu,UNIVERSITY,,true,true,,,New Zealand,2.26,6711.56,https://www.uni43.edu
+,Everest College of Arts 44,,University,uni44@example.edu,UNIVERSITY,,true,true,,,Canada,3.28,9161.0,https://www.uni44.edu
+,Royal Business School 45,,University,uni45@example.edu,UNIVERSITY,,true,true,,,New Zealand,2.0,7154.08,https://www.uni45.edu
+,Pacific Medical College 46,,University,uni46@example.edu,UNIVERSITY,,true,true,,,UK,2.51,12818.17,https://www.uni46.edu
+,Everest Business School 47,,University,uni47@example.edu,UNIVERSITY,,true,true,,,Canada,3.03,19963.47,https://www.uni47.edu
+,Pacific Institute of Tech 48,,University,uni48@example.edu,UNIVERSITY,,true,true,,,Australia,3.02,14879.48,https://www.uni48.edu
+,National University 49,,University,uni49@example.edu,UNIVERSITY,,true,true,,,New Zealand,2.71,8592.55,https://www.uni49.edu
+,Eastern Business School 50,,University,uni50@example.edu,UNIVERSITY,,true,true,,,New Zealand,3.46,5809.59,https://www.uni50.edu
+,Central Medical College 51,,University,uni51@example.edu,UNIVERSITY,,true,true,,,UK,2.78,6757.16,https://www.uni51.edu
+,Pacific Business School 52,,University,uni52@example.edu,UNIVERSITY,,true,true,,,UK,2.42,17191.28,https://www.uni52.edu
+,Himalayan College of Arts 53,,University,uni53@example.edu,UNIVERSITY,,true,true,,,Canada,2.99,18410.32,https://www.uni53.edu
+,Everest University 54,,University,uni54@example.edu,UNIVERSITY,,true,true,,,USA,2.49,9908.08,https://www.uni54.edu
+,National Medical College 55,,University,uni55@example.edu,UNIVERSITY,,true,true,,,UK,2.79,19890.41,https://www.uni55.edu
+,Himalayan University 56,,University,uni56@example.edu,UNIVERSITY,,true,true,,,Germany,2.17,17089.25,https://www.uni56.edu
+,Global Institute of Tech 57,,University,uni57@example.edu,UNIVERSITY,,true,true,,,Canada,3.08,7915.29,https://www.uni57.edu
+,Global Institute of Tech 58,,University,uni58@example.edu,UNIVERSITY,,true,true,,,UK,2.6,17353.29,https://www.uni58.edu
+,Global Medical College 59,,University,uni59@example.edu,UNIVERSITY,,true,true,,,Germany,2.01,17119.45,https://www.uni59.edu
+,Western University 60,,University,uni60@example.edu,UNIVERSITY,,true,true,,,New Zealand,3.48,8526.41,https://www.uni60.edu
+,Everest Institute of Tech 61,,University,uni61@example.edu,UNIVERSITY,,true,true,,,New Zealand,3.09,15221.77,https://www.uni61.edu
+,Everest Medical College 62,,University,uni62@example.edu,UNIVERSITY,,true,true,,,Australia,3.06,17925.59,https://www.uni62.edu
+,Pacific Medical College 63,,University,uni63@example.edu,UNIVERSITY,,true,true,,,USA,2.89,10700.28,https://www.uni63.edu
+,Global University 64,,University,uni64@example.edu,UNIVERSITY,,true,true,,,India,2.48,16102.61,https://www.uni64.edu
+,Royal College of Arts 65,,University,uni65@example.edu,UNIVERSITY,,true,true,,,New Zealand,2.05,13631.76,https://www.uni65.edu
+,Royal University 66,,University,uni66@example.edu,UNIVERSITY,,true,true,,,UK,3.04,9810.63,https://www.uni66.edu
+,Royal Medical College 67,,University,uni67@example.edu,UNIVERSITY,,true,true,,,New Zealand,2.88,6831.78,https://www.uni67.edu
+,Eastern University 68,,University,uni68@example.edu,UNIVERSITY,,true,true,,,Australia,2.3,5490.43,https://www.uni68.edu
+,Metropolitan University 69,,University,uni69@example.edu,UNIVERSITY,,true,true,,,UK,2.2,12532.22,https://www.uni69.edu
+,Central University 70,,University,uni70@example.edu,UNIVERSITY,,true,true,,,India,2.29,16830.16,https://www.uni70.edu
+,Everest Business School 71,,University,uni71@example.edu,UNIVERSITY,,true,true,,,Germany,2.02,17528.08,https://www.uni71.edu
+,Everest University 72,,University,uni72@example.edu,UNIVERSITY,,true,true,,,India,2.07,18120.83,https://www.uni72.edu
+,National University 73,,University,uni73@example.edu,UNIVERSITY,,true,true,,,USA,3.33,10632.12,https://www.uni73.edu
+,Global Business School 74,,University,uni74@example.edu,UNIVERSITY,,true,true,,,India,2.18,17967.61,https://www.uni74.edu
+,National University 75,,University,uni75@example.edu,UNIVERSITY,,true,true,,,Australia,3.3,11265.57,https://www.uni75.edu
+,Metropolitan Medical College 76,,University,uni76@example.edu,UNIVERSITY,,true,true,,,Canada,2.78,7703.17,https://www.uni76.edu
+,Himalayan College of Arts 77,,University,uni77@example.edu,UNIVERSITY,,true,true,,,Australia,2.26,16265.11,https://www.uni77.edu
+,Pacific University 78,,University,uni78@example.edu,UNIVERSITY,,true,true,,,Canada,2.77,7090.43,https://www.uni78.edu
+,Global University 79,,University,uni79@example.edu,UNIVERSITY,,true,true,,,USA,3.15,12426.89,https://www.uni79.edu
+,Metropolitan Business School 80,,University,uni80@example.edu,UNIVERSITY,,true,true,,,Germany,3.21,12745.07,https://www.uni80.edu
+,Central Medical College 81,,University,uni81@example.edu,UNIVERSITY,,true,true,,,Germany,2.95,5099.61,https://www.uni81.edu
+,Pacific College of Arts 82,,University,uni82@example.edu,UNIVERSITY,,true,true,,,USA,2.39,11016.17,https://www.uni82.edu
+,Eastern Medical College 83,,University,uni83@example.edu,UNIVERSITY,,true,true,,,USA,3.27,10237.3,https://www.uni83.edu
+,Central Medical College 84,,University,uni84@example.edu,UNIVERSITY,,true,true,,,USA,2.68,10129.58,https://www.uni84.edu
+,Global University 85,,University,uni85@example.edu,UNIVERSITY,,true,true,,,India,2.45,11377.67,https://www.uni85.edu
+,Global Medical College 86,,University,uni86@example.edu,UNIVERSITY,,true,true,,,India,2.66,8228.42,https://www.uni86.edu
+,Central College of Arts 87,,University,uni87@example.edu,UNIVERSITY,,true,true,,,Canada,2.63,6315.03,https://www.uni87.edu
+,Global Medical College 88,,University,uni88@example.edu,UNIVERSITY,,true,true,,,Canada,2.38,13994.85,https://www.uni88.edu
+,Metropolitan Institute of Tech 89,,University,uni89@example.edu,UNIVERSITY,,true,true,,,New Zealand,2.51,6469.46,https://www.uni89.edu
+,Royal College of Arts 90,,University,uni90@example.edu,UNIVERSITY,,true,true,,,India,2.86,16235.51,https://www.uni90.edu
+,Eastern Institute of Tech 91,,University,uni91@example.edu,UNIVERSITY,,true,true,,,Australia,2.17,5513.21,https://www.uni91.edu
+,Royal Medical College 92,,University,uni92@example.edu,UNIVERSITY,,true,true,,,Germany,2.59,8726.32,https://www.uni92.edu
+,Everest Business School 93,,University,uni93@example.edu,UNIVERSITY,,true,true,,,India,3.24,16571.01,https://www.uni93.edu
+,Western University 94,,University,uni94@example.edu,UNIVERSITY,,true,true,,,USA,2.63,6540.59,https://www.uni94.edu
+,Metropolitan University 95,,University,uni95@example.edu,UNIVERSITY,,true,true,,,Australia,3.06,12473.28,https://www.uni95.edu
+,Eastern College of Arts 96,,University,uni96@example.edu,UNIVERSITY,,true,true,,,Australia,2.17,5182.19,https://www.uni96.edu
+,Royal Institute of Tech 97,,University,uni97@example.edu,UNIVERSITY,,true,true,,,India,2.65,17266.01,https://www.uni97.edu
+,National Institute of Tech 98,,University,uni98@example.edu,UNIVERSITY,,true,true,,,Canada,3.25,13578.2,https://www.uni98.edu
+,Himalayan Business School 99,,University,uni99@example.edu,UNIVERSITY,,true,true,,,India,2.71,15909.8,https://www.uni99.edu
+,Eastern Medical College 100,,University,uni100@example.edu,UNIVERSITY,,true,true,,,India,2.49,5145.01,https://www.uni100.edu

@@ -1,0 +1,137 @@
+databaseChangeLog:
+  - changeSet:
+      id: 20260204-1
+      author: nishpachhya_dev
+      changes:
+        - createTable:
+            tableName: users
+            columns:
+              - column:
+                  name: id
+                  type: INT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: first_name
+                  type: VARCHAR(100)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: middle_name
+                  type: VARCHAR(100)
+              - column:
+                  name: last_name
+                  type: VARCHAR(100)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: email
+                  type: VARCHAR(255)
+                  constraints:
+                    unique: true
+                    nullable: false
+              - column:
+                  name: password
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: role
+                  type: VARCHAR(50)
+              - column:
+                  name: profile_picture_url
+                  type: VARCHAR(500)
+              - column:
+                  name: is_email_verified
+                  type: BOOLEAN
+                  defaultValueBoolean: false
+              - column:
+                  name: is_active
+                  type: BOOLEAN
+                  defaultValueBoolean: true
+
+        - createTable:
+            tableName: students
+            columns:
+              - column:
+                  name: user_id
+                  type: INT
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+                    foreignKeyName: fk_student_user
+                    referencedTableName: users
+                    referencedColumnNames: id
+              - column:
+                  name: gpa
+                  type: DECIMAL(3,2)
+              - column:
+                  name: ielts_score
+                  type: INT
+              - column:
+                  name: field_of_interest
+                  type: VARCHAR(255)
+              - column:
+                  name: annual_budget
+                  type: DECIMAL(15,2)
+              - column:
+                  name: is_visa_approved
+                  type: BOOLEAN
+                  defaultValueBoolean: false
+
+        - createTable:
+            tableName: universities
+            columns:
+              - column:
+                  name: user_id
+                  type: INT
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+                    foreignKeyName: fk_university_user
+                    referencedTableName: users
+                    referencedColumnNames: id
+              - column:
+                  name: country
+                  type: VARCHAR(100)
+              - column:
+                  name: min_gpa_required
+                  type: DECIMAL(3,2)
+              - column:
+                  name: average_tuition_fee
+                  type: DECIMAL(15,2)
+              - column:
+                  name: website_url
+                  type: VARCHAR(255)
+
+        - createTable:
+            tableName: consultancies
+            columns:
+              - column:
+                  name: user_id
+                  type: INT
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+                    foreignKeyName: fk_consultancy_user
+                    referencedTableName: users
+                    referencedColumnNames: id
+              - column:
+                  name: pan_number
+                  type: VARCHAR(50)
+              - column:
+                  name: is_moe_certified
+                  type: BOOLEAN
+                  defaultValueBoolean: false
+              - column:
+                  name: address
+                  type: VARCHAR(255)
+              - column:
+                  name: contact_number
+                  type: VARCHAR(20)
+              - column:
+                  name: rating
+                  type: DECIMAL(3,2)
+                  defaultValueNumeric: 0.0
